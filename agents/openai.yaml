@@ -1,0 +1,4 @@
+interface:
+  display_name: "DesignSkill"
+  short_description: "论文知识点教材式图解与网页配图"
+  default_prompt: "Use $designskill to turn a paper concept into a textbook-style diagram for a website, preferring SVG/HTML first and using imagegen only when a bitmap illustration is truly better."
